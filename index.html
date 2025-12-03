@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NLW Unite - Event Check-in</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>NLW Unite</h1>
+        <p>Sistema de Check-in e Inscrição em Eventos</p>
+    </header>
+
+    <main>
+        <section id="registration-form">
+            <form id="form-inscricao">
+                <fieldset>
+                    <legend>Nova Inscrição</legend>
+                    <div>
+                        <label for="nome">Nome Completo:</label>
+                        <input type="text" id="nome" name="nome" required>
+                    </div>
+                    <div>
+                        <label for="email">E-mail:</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <button type="submit">Inscrever</button>
+                </fieldset>
+            </form>
+        </section>
+
+        <section id="participants-list">
+            <h2>Participantes</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Participante</th>
+                        <th>Data de Inscrição</th>
+                        <th>Data do Check-in</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Linhas de participantes serão inseridas aqui pelo JavaScript -->
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <!-- day.js CDN e plugins -->
+    <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.10/dayjs.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.10/plugin/relativeTime.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.10/locale/pt-br.js"></script>
+    <script>
+        dayjs.extend(dayjs.plugin.relativeTime);
+        dayjs.locale('pt-br');
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
